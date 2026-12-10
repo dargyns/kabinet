@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#05070A" />
+    <title>DECADE 27 · Лиды</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #05070a;
+        --panel: #0c1013;
+        --panel2: #111619;
+        --line: rgba(255, 255, 255, 0.07);
+        --lime: #c8ff3d;
+        --text: #f3f6ee;
+        --muted: #98a095;
+        --dim: #6e776d;
+        --amber: #ffd166;
+        --blue: #8fc4ff;
+        --red: #ff8f8f;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background:
+          radial-gradient(
+            ellipse at 20% -10%,
+            rgba(120, 168, 52, 0.14),
+            transparent 55%
+          ),
+          radial-gradient(
+            ellipse at 90% 0%,
+            rgba(44, 74, 96, 0.18),
+            transparent 50%
+          ),
+          var(--bg);
+        color: var(--text);
+        font-family:
+          Inter,
+          system-ui,
+          -apple-system,
+          sans-serif;
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: inherit;
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+      .wrap {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(5, 7, 10, 0.82);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--line);
+      }
+      .head {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-height: 64px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: Unbounded, sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        text-transform: uppercase;
+        text-decoration: none;
+      }
+      .mark {
+        width: 30px;
+        height: 30px;
+        border-radius: 9px;
+        display: grid;
+        place-items: center;
+        background: rgba(200, 255, 61, 0.1);
+        border: 1px solid rgba(200, 255, 61, 0.4);
+        color: var(--lime);
+      }
+      .head-right {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .updated {
+        font-size: 10px;
+        color: var(--dim);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--text);
+        padding: 8px 12px;
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        cursor: pointer;
+        text-decoration: none;
+        transition: 0.18s;
+      }
+      .btn:hover {
+        border-color: rgba(255, 255, 255, 0.3);
+        background: rgba(255, 255, 255, 0.07);
+      }
+      .btn-lime {
+        background: var(--lime);
+        border-color: var(--lime);
+        color: #060a02;
+      }
+      .btn-lime:hover {
+        background: #fff;
+        border-color: #fff;
+      }
+      .btn-danger {
+        color: var(--red);
+      }
+      main {
+        padding: 22px 0 60px;
+      }
+      .title-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 18px;
+      }
+      h1 {
+        margin: 0;
+        font-family: Unbounded, sans-serif;
+        font-size: clamp(28px, 4vw, 46px);
+        letter-spacing: -0.05em;
+        line-height: 1;
+        text-transform: uppercase;
+      }
+      h1 span {
+        color: var(--lime);
+      }
+      .sub {
+        margin: 6px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+      .stat {
+        border: 1px solid var(--line);
+        background: rgba(12, 16, 19, 0.85);
+        border-radius: 14px;
+        padding: 12px 14px;
+      }
+      .stat span {
+        display: block;
+        color: var(--dim);
+        font-size: 9px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+      }
+      .stat b {
+        display: block;
+        margin-top: 4px;
+        font-family: Unbounded, sans-serif;
+        font-size: 24px;
+        letter-spacing: -0.04em;
+      }
+      .filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        align-items: center;
+        margin-bottom: 14px;
+      }
+      .chip {
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.02);
+        color: var(--muted);
+        border-radius: 999px;
+        padding: 7px 11px;
+        font-size: 11px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: 0.18s;
+      }
+      .chip:hover {
+        color: var(--text);
+        border-color: rgba(255, 255, 255, 0.25);
+      }
+      .chip.on {
+        background: rgba(200, 255, 61, 0.1);
+        border-color: rgba(200, 255, 61, 0.5);
+        color: var(--lime);
+      }
+      .search {
+        margin-left: auto;
+        display: flex;
+        gap: 7px;
+      }
+      .search input,
+      .select {
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--text);
+        border-radius: 9px;
+        padding: 8px 11px;
+        font-size: 12px;
+        outline: none;
+      }
+      .search input:focus,
+      .select:focus {
+        border-color: rgba(200, 255, 61, 0.5);
+      }
+      .search input {
+        width: 190px;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 16px;
+        align-items: start;
+      }
+      .list {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      .lead {
+        border: 1px solid var(--line);
+        background: rgba(12, 16, 19, 0.9);
+        border-radius: 14px;
+        padding: 13px 14px;
+        transition: 0.18s;
+      }
+      .lead:hover {
+        border-color: rgba(255, 255, 255, 0.16);
+      }
+      .lead.work {
+        border-color: rgba(143, 196, 255, 0.35);
+      }
+      .lead.won {
+        border-color: rgba(200, 255, 61, 0.35);
+      }
+      .lead-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+      }
+      .score {
+        background: rgba(200, 255, 61, 0.14);
+        color: var(--lime);
+        border-radius: 7px;
+        padding: 2px 7px;
+        font-size: 10px;
+        font-weight: 700;
+      }
+      .st {
+        font-size: 9px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      .st.new {
+        color: var(--amber);
+      }
+      .st.work {
+        color: var(--blue);
+      }
+      .st.won {
+        color: var(--lime);
+      }
+      .st.lost,
+      .st.hidden {
+        color: var(--dim);
+      }
+      .meta-small {
+        color: var(--dim);
+        font-size: 10px;
+      }
+      .time {
+        margin-left: auto;
+        color: var(--dim);
+        font-size: 10px;
+      }
+      .message {
+        margin: 8px 0 0;
+        font-size: 13px;
+        line-height: 1.5;
+        color: rgba(243, 246, 238, 0.9);
+      }
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 14px;
+        margin-top: 7px;
+        color: var(--dim);
+        font-size: 10.5px;
+      }
+      .meta .reason {
+        color: rgba(200, 255, 61, 0.75);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 10px;
+      }
+      .actions .btn {
+        padding: 6px 9px;
+        font-size: 9.5px;
+      }
+      .empty {
+        border: 1px dashed rgba(255, 255, 255, 0.12);
+        border-radius: 16px;
+        padding: 34px 20px;
+        text-align: center;
+        color: var(--dim);
+        font-size: 13px;
+        line-height: 1.6;
+      }
+      .empty b {
+        color: var(--text);
+        display: block;
+        margin-bottom: 6px;
+        font-size: 14px;
+      }
+      .side {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        background: rgba(12, 16, 19, 0.85);
+        border-radius: 14px;
+        padding: 13px 14px;
+      }
+      .card h3 {
+        margin: 0 0 9px;
+        font-size: 9px;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--dim);
+        font-weight: 600;
+      }
+      .chat-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 6px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        font-size: 11px;
+      }
+      .chat-row:last-child {
+        border-bottom: 0;
+      }
+      .chat-row span {
+        color: var(--muted);
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .chat-row b {
+        color: var(--lime);
+        font-weight: 600;
+      }
+      .muted {
+        color: var(--dim);
+        font-size: 11px;
+        line-height: 1.55;
+      }
+      dialog {
+        border: 1px solid var(--line);
+        background: #0b0f12;
+        color: var(--text);
+        border-radius: 16px;
+        max-width: 620px;
+        width: calc(100% - 32px);
+        padding: 0;
+      }
+      dialog::backdrop {
+        background: rgba(0, 0, 0, 0.65);
+        backdrop-filter: blur(3px);
+      }
+      .dialog-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 18px;
+        border-bottom: 1px solid var(--line);
+      }
+      .dialog-head h2 {
+        margin: 0;
+        font-family: Unbounded, sans-serif;
+        font-size: 16px;
+        text-transform: uppercase;
+      }
+      .dialog-body {
+        padding: 16px 18px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-height: 70vh;
+        overflow: auto;
+      }
+      .field label {
+        display: block;
+        font-size: 9px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--dim);
+        margin-bottom: 5px;
+        font-weight: 600;
+      }
+      .field textarea {
+        width: 100%;
+        min-height: 110px;
+        resize: vertical;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--text);
+        border-radius: 9px;
+        padding: 10px;
+        font-size: 12px;
+        line-height: 1.55;
+        outline: none;
+      }
+      .field textarea:focus {
+        border-color: rgba(200, 255, 61, 0.5);
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .tag {
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(243, 246, 238, 0.6);
+        border-radius: 5px;
+        padding: 3px 6px;
+        font-size: 9.5px;
+      }
+      .toast {
+        position: fixed;
+        left: 50%;
+        bottom: 22px;
+        transform: translateX(-50%) translateY(20px);
+        background: var(--lime);
+        color: #060a02;
+        border-radius: 10px;
+        padding: 9px 16px;
+        font-size: 12px;
+        font-weight: 600;
+        opacity: 0;
+        pointer-events: none;
+        transition: 0.25s;
+        z-index: 50;
+      }
+      .toast.show {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+      .err {
+        border: 1px solid rgba(255, 143, 143, 0.3);
+        background: rgba(255, 143, 143, 0.06);
+        color: var(--red);
+        border-radius: 10px;
+        padding: 10px 12px;
+        font-size: 12px;
+        margin-bottom: 12px;
+        display: none;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 18px 0;
+        color: var(--dim);
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      @media (max-width: 980px) {
+        .stats {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .layout {
+          grid-template-columns: 1fr;
+        }
+        .side {
+          order: 2;
+        }
+      }
+      @media (max-width: 620px) {
+        .stats {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .search {
+          margin-left: 0;
+          width: 100%;
+        }
+        .search input {
+          flex: 1;
+          width: auto;
+        }
+        .updated {
+          display: none;
+        }
+        .head {
+          min-height: 58px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap head">
+        <a class="brand" href="./">
+          <span class="mark">
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="8.5"
+                stroke="currentColor"
+                stroke-width="1.4"
+                opacity=".55"
+              />
+              <circle cx="12" cy="12" r="1.4" fill="currentColor" />
+              <path
+                d="M12 12 19 6"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span id="brand">DECADE 27 · Лиды</span>
+        </a>
+        <div class="head-right">
+          <span class="updated" id="updated">обновление…</span>
+          <button class="btn" id="settingsBtn" type="button">Настройки</button>
+          <button class="btn btn-lime" id="refreshBtn" type="button">
+            Обновить
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="title-row">
+        <div>
+          <h1>Горячие <span>лиды</span></h1>
+          <p class="sub" id="subtitle">
+            Люди, которые прямо сейчас спрашивают про подарки и Новый год
+          </p>
+        </div>
+      </div>
+
+      <div class="err" id="err"></div>
+
+      <div class="stats">
+        <div class="stat"><span>лидов сегодня</span><b id="sToday">0</b></div>
+        <div class="stat"><span>всего</span><b id="sTotal">0</b></div>
+        <div class="stat"><span>новые</span><b id="sNew">0</b></div>
+        <div class="stat"><span>в работе</span><b id="sWork">0</b></div>
+        <div class="stat"><span>готово</span><b id="sWon">0</b></div>
+        <div class="stat"><span>конверсия</span><b id="sConv">0%</b></div>
+      </div>
+
+      <div class="filters">
+        <button class="chip on" data-status="all" type="button">Все</button>
+        <button class="chip" data-status="new" type="button">Новые</button>
+        <button class="chip" data-status="work" type="button">В работе</button>
+        <button class="chip" data-status="won" type="button">Готово</button>
+        <button class="chip" data-status="hidden" type="button">Скрытые</button>
+        <select class="select" id="categoryFilter" aria-label="Категория">
+          <option value="all">Все категории</option>
+        </select>
+        <div class="search">
+          <input
+            id="search"
+            type="search"
+            placeholder="Поиск по тексту"
+            aria-label="Поиск"
+          />
+        </div>
+      </div>
+
+      <div class="layout">
+        <section class="list" id="list" aria-live="polite"></section>
+        <aside class="side">
+          <div class="card">
+            <h3>Чаты</h3>
+            <div id="chats"></div>
+          </div>
+          <div class="card">
+            <h3>Правила</h3>
+            <p class="muted" id="rulesMini"></p>
+            <button
+              class="btn"
+              id="openRules"
+              type="button"
+              style="width: 100%; margin-top: 8px"
+            >
+              Показать правила
+            </button>
+          </div>
+          <div class="card">
+            <h3>Как это работает</h3>
+            <p class="muted">
+              GitHub Action раз в 10 минут забирает новые сообщения бота,
+              фильтрует по фразам и обновляет этот файл. Кабинет читает готовые
+              лиды, поэтому работает даже без Chatium и без сервера.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        DECADE 27 · данные из Telegram · кабинет работает на GitHub Pages
+      </div>
+    </footer>
+
+    <dialog id="settingsDialog">
+      <div class="dialog-head">
+        <h2>Настройки</h2>
+        <button class="btn" id="closeSettings" type="button">Закрыть</button>
+      </div>
+      <div class="dialog-body">
+        <div class="field">
+          <label for="replyText">Шаблон ответа</label>
+          <textarea id="replyText"></textarea>
+          <button
+            class="btn"
+            id="copyReply"
+            type="button"
+            style="margin-top: 8px"
+          >
+            Скопировать ответ
+          </button>
+        </div>
+        <div class="field">
+          <label>Фразы-триггеры</label>
+          <div class="tags" id="triggerTags"></div>
+        </div>
+        <div class="field">
+          <label>Слова-исключения</label>
+          <div class="tags" id="exclusionTags"></div>
+        </div>
+        <div class="field">
+          <label>Получатель</label>
+          <p class="muted" id="recipient"></p>
+        </div>
+        <div class="field">
+          <label>Свежесть</label>
+          <p class="muted" id="freshness"></p>
+        </div>
+        <p class="muted">
+          Настройки лежат в <code>data/config.json</code>. Меняйте файл в GitHub
+          и обновляйте страницу. Кнопка ниже скачивает актуальный JSON.
+        </p>
+        <button class="btn" id="downloadConfig" type="button">
+          Скачать config.json
+        </button>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast"></div>
+
+    <script>
+      const STATUS_KEY = "decade27_lead_statuses_v1";
+      let DATA = { updatedAt: null, leads: [] };
+      let CONFIG = null;
+      let statuses = {};
+      try {
+        statuses = JSON.parse(localStorage.getItem(STATUS_KEY) || "{}");
+      } catch (e) {
+        statuses = {};
+      }
+
+      let filterStatus = "all";
+      let filterCategory = "all";
+      let filterText = "";
+
+      const $ = (id) => document.getElementById(id);
+      const esc = (value) =>
+        String(value ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+
+      function statusOf(lead) {
+        return statuses[lead.id] || lead.status || "new";
+      }
+      function statusLabel(status) {
+        return (
+          {
+            new: "Новый",
+            work: "В работе",
+            won: "Готово",
+            lost: "Отказ",
+            hidden: "Скрыт",
+          }[status] || status
+        );
+      }
+      function saveStatus(id, status) {
+        statuses[id] = status;
+        localStorage.setItem(STATUS_KEY, JSON.stringify(statuses));
+      }
+      function toast(text) {
+        const el = $("toast");
+        el.textContent = text;
+        el.classList.add("show");
+        clearTimeout(toast._t);
+        toast._t = setTimeout(() => el.classList.remove("show"), 2200);
+      }
+      function timeAgo(value) {
+        if (!value) return "";
+        const diff = Date.now() - new Date(value).getTime();
+        const minutes = Math.round(diff / 60000);
+        if (minutes < 1) return "только что";
+        if (minutes < 60) return `${minutes} мин назад`;
+        const hours = Math.round(minutes / 60);
+        if (hours < 24) return `${hours} ч назад`;
+        return new Date(value).toLocaleString("ru-RU", {
+          day: "2-digit",
+          month: "short",
+          hour: "2-digit",
+          minute: "2-digit",
+        });
+      }
+      function isToday(value) {
+        if (!value) return false;
+        const d = new Date(value),
+          now = new Date();
+        return (
+          d.getFullYear() === now.getFullYear() &&
+          d.getMonth() === now.getMonth() &&
+          d.getDate() === now.getDate()
+        );
+      }
+
+      async function load() {
+        try {
+          const ts = Date.now();
+          const [leadsRes, configRes] = await Promise.all([
+            fetch(`data/leads.json?t=${ts}`, { cache: "no-store" }),
+            fetch(`data/config.json?t=${ts}`, { cache: "no-store" }),
+          ]);
+          if (!leadsRes.ok) throw new Error("leads.json: " + leadsRes.status);
+          if (!configRes.ok)
+            throw new Error("config.json: " + configRes.status);
+          DATA = await leadsRes.json();
+          CONFIG = await configRes.json();
+          if (!Array.isArray(DATA.leads)) DATA.leads = [];
+          $("err").style.display = "none";
+          applyConfig();
+          render();
+        } catch (error) {
+          $("err").textContent =
+            "Не удалось загрузить данные: " +
+            error.message +
+            ". Проверьте, что data/leads.json лежит рядом с index.html.";
+          $("err").style.display = "block";
+        }
+      }
+
+      function applyConfig() {
+        if (!CONFIG) return;
+        $("brand").textContent = (CONFIG.brand || "DECADE 27") + " · Лиды";
+        $("subtitle").textContent =
+          CONFIG.subtitle ||
+          "Люди, которые прямо сейчас спрашивают про подарки и Новый год";
+        $("replyText").value = CONFIG.reply || "";
+        $("recipient").textContent = CONFIG.recipient
+          ? "Telegram ID " + CONFIG.recipient
+          : "не указан";
+        $("freshness").textContent =
+          `Сообщения не старше ${CONFIG.freshnessHours || 36} часов`;
+        $("rulesMini").textContent =
+          `Триггеров: ${(CONFIG.triggers || []).length}. Исключений: ${(CONFIG.exclusions || []).length}. Свежесть: ${CONFIG.freshnessHours || 36} ч.`;
+        $("triggerTags").innerHTML = (CONFIG.triggers || [])
+          .map((t) => `<span class="tag">${esc(t)}</span>`)
+          .join("");
+        $("exclusionTags").innerHTML = (CONFIG.exclusions || [])
+          .map((t) => `<span class="tag">${esc(t)}</span>`)
+          .join("");
+      }
+
+      function filtered() {
+        return DATA.leads.filter((lead) => {
+          const status = statusOf(lead);
+          if (filterStatus !== "all" && status !== filterStatus) return false;
+          if (filterCategory !== "all" && lead.category !== filterCategory)
+            return false;
+          if (filterText) {
+            const haystack =
+              `${lead.message} ${lead.authorUsername} ${lead.authorName} ${lead.chatTitle}`.toLowerCase();
+            if (!haystack.includes(filterText.toLowerCase())) return false;
+          }
+          return true;
+        });
+      }
+
+      function renderStats() {
+        const leads = DATA.leads;
+        const today = leads.filter((lead) => isToday(lead.createdAt)).length;
+        const fresh = leads.filter((lead) => statusOf(lead) === "new").length;
+        const work = leads.filter((lead) => statusOf(lead) === "work").length;
+        const won = leads.filter((lead) => statusOf(lead) === "won").length;
+        const lost = leads.filter((lead) => statusOf(lead) === "lost").length;
+        const closed = won + lost;
+        $("sToday").textContent = today;
+        $("sTotal").textContent = leads.length;
+        $("sNew").textContent = fresh;
+        $("sWork").textContent = work;
+        $("sWon").textContent = won;
+        $("sConv").textContent = closed
+          ? Math.round((won / closed) * 100) + "%"
+          : "0%";
+        $("updated").textContent = DATA.updatedAt
+          ? "обновлено " + timeAgo(DATA.updatedAt)
+          : "ожидание данных";
+      }
+
+      function renderCategories() {
+        const select = $("categoryFilter");
+        const current = select.value;
+        const categories = [
+          ...new Set(DATA.leads.map((lead) => lead.category).filter(Boolean)),
+        ].sort();
+        select.innerHTML =
+          `<option value="all">Все категории</option>` +
+          categories
+            .map((c) => `<option value="${esc(c)}">${esc(c)}</option>`)
+            .join("");
+        select.value = categories.includes(current) ? current : "all";
+        filterCategory = select.value;
+      }
+
+      function renderChats() {
+        const map = new Map();
+        for (const lead of DATA.leads) {
+          const title = lead.chatTitle || "Без названия";
+          map.set(title, (map.get(title) || 0) + 1);
+        }
+        const rows = [...map.entries()]
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 10);
+        $("chats").innerHTML = rows.length
+          ? rows
+              .map(
+                ([title, count]) =>
+                  `<div class="chat-row"><span title="${esc(title)}">${esc(title)}</span><b>${count}</b></div>`,
+              )
+              .join("")
+          : `<p class="muted">Чатов пока нет. Добавьте бота в группы.</p>`;
+      }
+
+      function renderLeads() {
+        const leads = filtered();
+        if (!leads.length) {
+          $("list").innerHTML =
+            `<div class="empty"><b>Пока нет лидов</b>Добавьте бота в группы Telegram и напишите тестовое сообщение с фразой «что подарить».<br/>Сборщик обновляет данные раз в 10 минут.</div>`;
+          return;
+        }
+        $("list").innerHTML = leads
+          .map((lead) => {
+            const status = statusOf(lead);
+            const username = lead.authorUsername
+              ? "@" + lead.authorUsername
+              : "";
+            const contact = lead.authorUsername
+              ? `https://t.me/${encodeURIComponent(lead.authorUsername)}`
+              : "";
+            return `
+          <article class="lead ${status}">
+            <div class="lead-top">
+              <span class="score">${Number(lead.score) || 0}</span>
+              <span class="st ${status}">${statusLabel(status)}</span>
+              <span class="meta-small">· ${esc(lead.category || "Подарки")}</span>
+              <span class="time">${esc(timeAgo(lead.createdAt))}</span>
+            </div>
+            <p class="message">«${esc(lead.message)}»</p>
+            <div class="meta">
+              ${lead.chatTitle ? `<span>${esc(lead.chatTitle)}</span>` : ""}
+              ${username ? `<span>${esc(username)}</span>` : lead.authorName ? `<span>${esc(lead.authorName)}</span>` : ""}
+              ${lead.reason ? `<span class="reason">${esc(lead.reason)}</span>` : ""}
+            </div>
+            <div class="actions">
+              ${status !== "work" && status !== "won" ? `<button class="btn btn-lime" data-act="work" data-id="${esc(lead.id)}" type="button">В работу</button>` : ""}
+              ${status !== "won" ? `<button class="btn" data-act="won" data-id="${esc(lead.id)}" type="button">Готово</button>` : ""}
+              ${status !== "hidden" ? `<button class="btn" data-act="hidden" data-id="${esc(lead.id)}" type="button">Скрыть</button>` : ""}
+              <button class="btn" data-act="copy" type="button">Скопировать ответ</button>
+              ${lead.messageUrl ? `<a class="btn" href="${esc(lead.messageUrl)}" target="_blank" rel="noopener">Открыть сообщение</a>` : ""}
+              ${contact ? `<a class="btn" href="${esc(contact)}" target="_blank" rel="noopener">Написать →</a>` : ""}
+            </div>
+          </article>`;
+          })
+          .join("");
+      }
+
+      function render() {
+        renderStats();
+        renderCategories();
+        renderChats();
+        renderLeads();
+      }
+
+      document.addEventListener("click", (event) => {
+        const target = event.target.closest("[data-act]");
+        if (!target) return;
+        const id = target.getAttribute("data-id");
+        const act = target.getAttribute("data-act");
+        if (act === "copy") {
+          const text = CONFIG?.reply || "";
+          navigator.clipboard
+            .writeText(text)
+            .then(() => toast("Ответ скопирован"))
+            .catch(() => toast("Скопируйте текст вручную"));
+          return;
+        }
+        if (id) {
+          saveStatus(id, act);
+          render();
+          toast("Статус обновлён");
+        }
+      });
+
+      document.querySelectorAll("[data-status]").forEach((button) => {
+        button.addEventListener("click", () => {
+          filterStatus = button.getAttribute("data-status");
+          document
+            .querySelectorAll("[data-status]")
+            .forEach((item) => item.classList.toggle("on", item === button));
+          renderLeads();
+        });
+      });
+
+      $("categoryFilter").addEventListener("change", (event) => {
+        filterCategory = event.target.value;
+        renderLeads();
+      });
+      $("search").addEventListener("input", (event) => {
+        filterText = event.target.value.trim();
+        renderLeads();
+      });
+      $("refreshBtn").addEventListener("click", load);
+      $("settingsBtn").addEventListener("click", () =>
+        $("settingsDialog").showModal(),
+      );
+      $("openRules").addEventListener("click", () =>
+        $("settingsDialog").showModal(),
+      );
+      $("closeSettings").addEventListener("click", () =>
+        $("settingsDialog").close(),
+      );
+      $("copyReply").addEventListener("click", () => {
+        navigator.clipboard
+          .writeText($("replyText").value)
+          .then(() => toast("Ответ скопирован"))
+          .catch(() => toast("Скопируйте вручную"));
+      });
+      $("downloadConfig").addEventListener("click", () => {
+        const blob = new Blob(
+          [JSON.stringify({ ...CONFIG, reply: $("replyText").value }, null, 2)],
+          { type: "application/json" },
+        );
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = "config.json";
+        link.click();
+        URL.revokeObjectURL(link.href);
+      });
+
+      load();
+      setInterval(load, 300000);
+    </script>
+  </body>
+</html>
