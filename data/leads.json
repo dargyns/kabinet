@@ -1,4 +1,19 @@
 {
-  "updatedAt": null,
-  "leads": []
+  "updatedAt": "2026-12-10T13:12:46.346Z",
+  "leads": [
+    {
+      "id": "-1004443440503_109",
+      "score": 94,
+      "category": "Подарки",
+      "reason": "спрашивает, что подарить",
+      "message": "что подарить",
+      "authorName": "Артём Черепанов",
+      "authorUsername": "artem_cherepanov",
+      "chatTitle": "Отчетная💴🥁🏌️‍♂️",
+      "chatUsername": "",
+      "messageUrl": "https://t.me/c/4443440503/109",
+      "createdAt": "2026-12-10T13:12:07.000Z",
+      "status": "new"
+    }
+  ]
 }
