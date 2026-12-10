@@ -1,0 +1,52 @@
+name: leadgen-collect
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leadgen-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Зависимости
+        run: npm install --no-audit --no-fund
+
+      - name: Автопоиск групп
+        continue-on-error: true
+        env:
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          AUTO_JOIN: "1"
+          MAX_JOINS: "3"
+        run: node userbot.mjs
+
+      - name: Собрать сообщения бота
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node collect.mjs
+
+      - name: Закоммитить лиды
+        run: |
+          git config user.name "leadgen-bot"
+          git config user.email "leadgen-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "leadgen: новые лиды"
+          git push
